@@ -444,6 +444,16 @@ table.cmp tr:hover td{background:#FFF8E5}
 .who4 span{display:block;font-size:15px;line-height:1.35;margin-top:4px;color:var(--ink);font-weight:500}
 .sq{font-size:21px;font-weight:700;color:var(--ink)}
 .sq em{font-style:normal;color:var(--blue)}
+.slide .formqr{position:absolute!important;z-index:3;background:#fff;border:2px solid var(--line);border-radius:22px;box-shadow:0 14px 40px rgba(2,21,48,.12);padding:22px;display:flex;gap:22px;align-items:center}
+.formqr img{width:190px;height:190px;display:block}
+.formqr .t{font-size:16px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--blue)}
+.formqr .u{font-size:21px;white-space:nowrap;font-weight:800;color:var(--navy);margin-top:8px}
+.formqr .s{font-size:17px;color:#5B6B82;margin-top:8px;line-height:1.35}
+.slide .formqr.fqv{flex-direction:column;text-align:center;width:370px;right:120px;top:210px}
+.formqr.fqv img{width:250px;height:250px}
+.slide .formqr.fqh{right:120px;top:40px;width:640px;padding:14px 22px}
+.formqr.fqh img{width:150px;height:150px}
+#slide-poll .poll{max-width:1240px}
 </style>
 </head>
 <body>
@@ -490,14 +500,15 @@ table.cmp tr:hover td{background:#FFF8E5}
   <aside class="notes">Chaque intervenant se présente en 1 minute : parcours, activité, lien avec la conception assistée par ordinateur (CAO). Remercier les partenaires.</aside>
 </section>
 
-<section class="slide light" data-title="Sondage">
+<section class="slide light" data-title="Sondage" id="slide-poll">
   <div class="grid"></div>
   <span class="simtag">● Sondage en direct</span>
   <h2>Aujourd'hui, vous concevez <em>avec quoi</em> ?</h2>
-  <p class="lead">Répondez dans le chat : nous comptons les réponses ensemble (boutons + / −).</p>
+  <p class="lead">Scannez le QR code ou ouvrez le lien envoyé dans le chat : 1 minute pour répondre.</p>
+  <div class="formqr fqv"><img src="data:image/png;base64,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" alt="QR code du sondage"><div><div class="t">Répondez ici</div><div class="u">forms.gle/ZwZpsPrnYuwqnwez6</div><div class="s">Formulaire CPA Togo</div></div></div>
   <div class="poll" id="poll"></div>
   <div style="margin-top:26px;display:flex;gap:16px;align-items:center"><button class="btn" id="pollReset">Remettre à zéro</button><span class="note" id="pollTotal"></span></div>
-  <aside class="notes">Lire les réponses du chat et cliquer sur + pour chaque réponse. Commenter le résultat : beaucoup de gens conçoivent encore sur papier ou sur des outils qui ne sont pas faits pour la conception technique.</aside>
+  <aside class="notes">Envoyer dans le chat Zoom le lien https://forms.gle/ZwZpsPrnYuwqnwez6 et laisser 1 minute. Les réponses arrivent dans le Google Sheets « CPA Togo · Webinaire 5 déc. 2026 — Réponses participants » : reporter les totaux avec les boutons + / −. Commenter le résultat : beaucoup de gens conçoivent encore sur papier ou sur des outils qui ne sont pas faits pour la conception technique.</aside>
 </section>
 
 <section class="slide dark section" data-title="Partie 1">
@@ -1078,11 +1089,12 @@ table.cmp tr:hover td{background:#FFF8E5}
   <div class="grid"></div>
   <span class="simtag">▶ Simulation 10</span>
   <h2>Assistant : <em>quel logiciel pour moi</em> ?</h2>
+  <div class="formqr fqh"><img src="data:image/png;base64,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" alt="QR code de l'assistant"><div><div class="t">À vous de répondre</div><div class="u">forms.gle/ERXCpnNXtVHzGWoz6</div><div class="s">Recevez une recommandation personnalisée de CPA Togo</div></div></div>
   <div class="wiz">
     <div class="card q"><div class="steps" id="wz_steps"></div><h3 id="wz_q"></h3><div class="opts" id="wz_opts"></div><div style="margin-top:22px;display:flex;gap:12px"><button class="btn" id="wz_back">← Retour</button><button class="btn" id="wz_reset">Recommencer</button></div></div>
     <div class="card res" id="wz_res"><h3>Votre recommandation</h3><p class="lead" style="font-size:24px">Répondez aux questions à gauche : la recommandation s'affiche ici.</p></div>
   </div>
-  <aside class="notes">Faire l'exercice avec un participant volontaire qui décrit sa situation. La recommandation donne une famille de logiciels et des exemples, à confirmer ensuite avec la matrice de décision et un essai.</aside>
+  <aside class="notes">Envoyer dans le chat Zoom le lien https://forms.gle/ERXCpnNXtVHzGWoz6 : chaque participant remplit l'assistant, CPA Togo le recontacte ensuite avec une proposition. Faire l'exercice avec un participant volontaire qui décrit sa situation. La recommandation donne une famille de logiciels et des exemples, à confirmer ensuite avec la matrice de décision et un essai.</aside>
 </section>
 
 <section class="slide dark section" data-title="Partie 3">
